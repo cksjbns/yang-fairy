@@ -4,6 +4,8 @@
 
 **这是什么**：本仓库是「B 站养鱼」插件 `dsh-bili-whale` 1.0.4 的分发副本，改名为「养 Fairy」。本体、思路和全部基础能力都来自原作者 [Alterssss/dsh-bili-whale](https://github.com/Alterssss/dsh-bili-whale)，在此鸣谢。原作者如果不愿意，可以随时联系下架本仓库。
 
+> **有疑问？** 直接私信 B 站账号 **氯化氢离子** —— 虽然作者本人也不是很懂，都是 DeepSeek 跑的 awa
+
 **下载**：不想 `git clone` 的，直接去 [Releases](https://github.com/cksjbns/yang-fairy/releases) 下 zip。
 
 ---
