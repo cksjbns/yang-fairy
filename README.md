@@ -81,9 +81,9 @@ dsh plugin --profile desktop add "link:$PWD"
 
 ## 人设提示词
 
-仓库附带的 [`docs/Fairy-人设提示词.md`](docs/Fairy-人设提示词.md) 是 Fairy 的完整人设提示词存档，Releases 里也单独提供了一份。
+仓库附带的 [`docs/Fairy-人设提示词.md`](docs/Fairy-人设提示词.md) 是 Fairy 的完整人设提示词存档；Releases 里另有一份副本，文件名 `Fairy-persona.md`（GitHub 会把附件名里的中文字符抹掉，所以用了英文名）。
 
-**来源与致谢**：这份人设提示词来源于 QQ 群 `1124349108`。本人不是该群群主，群主是 B 站 UP 主 [橙汁本色](https://space.bilibili.com/)。人设内容归原作者，这里只做存档与分发。
+**来源与致谢**：这份人设提示词来源于 QQ 群 `1124349108`。本人不是该群群主，群主是 B 站 UP 主 **橙汁本色**。人设内容归原作者，这里只做存档与分发。
 
 ---
 ## 免责声明
