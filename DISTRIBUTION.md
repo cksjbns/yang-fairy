@@ -1,1 +1,52 @@
-IyBkc2gtYmlsaS13aGFsZSAxLjAuNCDCtyDliIblj5Hlia/mnKwKCuS4gOWll+i3keWcqCBbRGVlcFNlZWsgSGFybmVzc10oaHR0cHM6Ly9naXRodWIuY29tL2RlZXBzZWVrLWFpKe+8iERTSO+8iemHjOeahOOAjEIg56uZ5YW76bG844CN5o+S5Lu277ya6K6p5LiA5LiqIEIg56uZ6LSm5Y+36Ieq5bex5oyJ5L2c5oGv6YaS5p2l77yM5om+54mH44CB55yL54mH44CB6K+75a2X5bmV44CB5YaZ5pel6K6w77yM5Zue5aSN6K+E6K665ZKM56eB5L+h77yM5oqK5YC85b6X55qE5YaF5a655YiG5Lqr57uZ5L2g44CCCgrov5nku73lia/mnKzku47kuIDlj7DnnJ/lrp7lnKjnlKjnmoTmnLrlmajkuIrmlbTnkIblh7rmnaXvvIzkuKrkurrmlbDmja7vvIjotKblj7cgbWlk44CB5pi156ew44CB5Y+j5ZGz5YGP5aW944CB5pys5py66Lev5b6E77yJ5bey5riF56m644CC5Y6f5aeL6aG555uu77yaYGh0dHBzOi8vZ2l0aHViLmNvbS9BbHRlcnNzc3MvZHNoLWJpbGktd2hhbGVg77yITUlU77yJ44CCCgojIyDkuI7kuIrmuLggMS4wLjMg55qE5beu5byCCgotICoq5Zue5aSN6IqC5rWBKirvvIhgbGlzdGVuLmNvb2xkb3duTWluYO+8jOm7mOiupCAzMCDliIbpkp/vvInvvJrkuKTmrKHlm57lpI3kuYvpl7TnmoTorqHml7botbfngrnmmK/jgIzlpbnnnJ/nmoTmioror4Torrrlj5Hlh7rljrvkuobjgI3nmoTml7bliLvvvIzkuI3mmK/mlLbliLDmtojmga/nmoTml7bliLvjgILlhrfljbTmnJ/lhoXliLDovr7nmoTlpJbpg6ggQCDkuI7lm57lpI3nm7TmjqXkuKLlvIPigJTigJTkuI3mipXpgJLjgIHkuI3lhpnkuovku7bjgIHkuI3ov5vorrDlv4bvvIzkuZ/kuI3lnKjkuYvlkI7ooaXlj5HvvJvkuLvkurrotKblj7fvvIhgb3duZXIubWlkYO+8ieS4jeWPl+mZkOWItu+8jOWQjOaXtuS4jeS8mumHjee9ruWIq+S6uueahOWGt+WNtOOAggotICoq5pGY6KaB5ZCM5q2l6L+H5rukKirvvJpgY29tbWVudC1kaWdlc3RgIOS8muaMieWGt+WNtOeql+WPo+aOkumZpOiiq+S4ouW8g+eahOa2iOaBr++8jOWQpuWImeWug+S7rOS4i+S4gOi9ruS8muS7juaUtuS7tueusemHjeaWsOWGkuWHuuadpeOAgeWPiOiiq+WbnuS4gOasoeOAggotICoq5aSc6Ze05ZSk6YaS5pS55qe95L2N5Yi2KirvvJrnrKwgayDmrKHllKTphpLlm7rlrprokL3lnKjnqpflj6PnmoTnrKwgayDkuKrmp73kvY3vvIzkuI3kvJrmiormrKHmlbDmtarotLnlnKjnqpflj6PlsL7pg6jjgIIKLSAqKuebkeWQrOaPkOekuioq77ya5Zue5aSN5YmN5b+F6aG75YWIIGBkZWJyaWVmYCDpgqPmnaHop4bpopHvvIzmsqHor7vliLDnlLvpnaLlkozmloflrZflsLHkuI3orrjor7TnnIvov4fvvJvlhbbku5bkurrlnKjmnYPpmZDlhoXpu5jorqTnm7TmjqXlm57vvIzkuI3lho3lhYjlhpnojYnnqL/nrYnkurrlt6XlrqHmoLjjgIIKLSAqKuihjOS4uuaWh+ahoyoq77ya5paw5aKe44CM5pKe6KeB5Yir5Lq65Zyo6IGK44CK57ud5Yy66Zu244CL6YeM55qE6Ieq5bex44CN4oCU4oCU6buY6K6k5LiN5Zue77yM5Zub5p2h5ZCM5pe25oiQ56uL5omN5Zue5LiA5p2h77yM5q+P5aSp5pyA5aSa5LiA5p2h44CCCgojIyDlronoo4UKCuWJjee9ru+8mk5vZGUuanMgYF4yMi4xMy4wIHx8ID49MjMuNC4wYO+8m2BmZm1wZWdgIOWPr+mAie+8iOaKveW4p+eci+eUu+mdoueUqO+8jOS4jeijheWwseWPquiDveeUqOaWh+Wtl+a1j+iniO+8ieOAggoKMS4g6Kej5Y6L5Yiw5Lu75oSP55uu5b2V77yM5L6L5aaCIGB+Ly5kc2gvcGx1Z2lucy9kc2gtYmlsaS13aGFsZWDjgIIKMi4g5ZyoIERTSCDph4zmiafooYzvvIjot6/lvoTmjInkvaDnmoTlrp7pmYXkvY3nva7mlLnvvInvvJoKCiAgIGBgYAogICBkc2ggcGx1Z2luIC0tcHJvZmlsZSBkZXNrdG9wIGFkZCBsaW5rOjzkvaDnmoTot6/lvoQ+L2RzaC1iaWxpLXdoYWxlCiAgIGBgYAoKMy4g6YeN5ZCvIERTSO+8jOiuvue9rumhteWHuueOsOOAjOWFu+mxvOOAjeOAggoKPiDljIXlkI3lv4Xpobvkv53mjIEgYGRzaC1iaWxpLXdoYWxlYO+8jGBjb3JkaXMucGF0Y2gueW1sYCDph4znmoQgYG5hbWU6YCDkuI7lroPkuIDoh7TvvJvmlLnlkI3kvJrlr7zoh7Torr7nva7pobUgNDA044CCCgojIyDnrKzkuIDmrKHphY3nva4KCjEuIOaKiiBgZG9jcy9jb25maWcuZXhhbXBsZS5qc29uYCDlpI3liLbliLAgYH4vLmRzaC9iaWxpLXdoYWxlLmNvbmZpZy5qc29uYO+8jOiHs+WwkeWhq+S4ieS4quWcsOaWue+8mgogICAtIGBvd25lci5taWRgIC8gYG93bmVyLm5hbWVg77ya5L2g6Ieq5bex77yI5Lya6KKrIEAg55qE5Lq677yJCiAgIC0gYHNlbGYubWlkYCAvIGBzZWxmLm5hbWVg77ya55So5p2l5YW755qE6YKj5Liq6LSm5Y+3CiAgIC0gYG5pZ2h0LndpbmRvd3Ng77ya5YWB6K646YaS5p2l55qE5pe25q6177yM5L6LIGBbeyJzdGFydCI6IjE4OjAwIiwiZW5kIjoiMjI6MzAiLCJ3YWtlcyI6M31dYAoyLiDnmbvlvZXvvJrorr7nva7pobXmiavnoIHnmbvlvZXvvIzmiJbmioogY29va2llIOWGmei/myBgfi8uYmlsaS1haS9jcmVkZW50aWFscy5qc29uYO+8iGBzZXNzZGF0YWDjgIFgYmlsaV9qY3Rg44CBYGJ1dmlkM2DvvInjgIIKMy4g5Lq66K6+77ya5o+S5Lu25q+P5qyh5oqV6YCS5Lya6K+7IGB+Ly5iaWxpLWFpL3BlcnNvbmEubWRg77yb5LiN5YaZ5Lmf6KGM77yM5Lya6YCA5ZueIGBjb25maWcucGVyc29uYWDjgIIKNC4g6LeR5LiA5qyh6Ieq5qOA77yaYG5vZGUgdG9vbHMvYmlsaS5tanMgc2VsZnRlc3Rg44CCCgojIyDlronlhajnuqblrpoKCi0g6LSm5Y+35Yet5o2u5Y+q6JC95pys5py677yIYH4vLmJpbGktYWkvYO+8ie+8jOaPkuS7tuS4jeS4iuS8oOS7u+S9leWcsOaWueOAggotIOaPkuS7tuiHquW4piBCIOermeivt+axgumZkOa1ge+8m+S4jeimgeaKiui9ruivoumXtOmalOWOi+WIsCA2MCDnp5Lku6XkuIvvvIzlkKbliJnlrrnmmJMgNDEy44CCCi0g5YWs5byA6K+E6K665Lya572y5ZCN5Yiw5L2g55qE5bCP5Y+35LiK77yM5YWI5oOz5riF5qWa5YaN5byA6Ieq5Yqo5YiG5Lqr44CCCgojIyDlt7Lnn6XpmZDliLYKCi0gQiDnq5njgIxA5oiR55qE44CN6YCa55+l5LiN5L+d6K+B6YCB6L6+77yb6K+E6K665Y+R5Ye65ZCO56uL5Yi75Yig6Zmk77yM6YCa55+l5Lya5LiA6LW35raI5aSx44CCCi0gYGxpc3Rlbi5hbGxEYXk9ZmFsc2VgIOaXtuWPquWcqCBgbmlnaHQud2luZG93c2Ag5pe25q6155uR5ZCs77yM5aSc6YeM5pS25Yiw55qEIEAg6KaB562J5LiL5LiA5Liq56qX5Y+j44CCCi0g5YWN6LS55oiW5byx5qih5Z6L5LiN6YCC5ZCI5b2T6buY6K6k5qih5Z6L77ya5YW76bG855qEIGZvcm1hdGlvbiDpnIDopoHnqLPlrpogSlNPTu+8jOW8seaooeWei+S8mui2heaXtuaIluS6p+WHuuaXoOaViOe7k+aehOOAggo=
+# dsh-bili-whale 1.0.4 · 分发副本
+
+一套跑在 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）里的「B 站养鱼」插件：让一个 B 站账号自己按作息醒来，找片、看片、读字幕、写日记，回复评论和私信，把值得的内容分享给你。
+
+这份副本从一台真实在用的机器上整理出来，个人数据（账号 mid、昵称、口味偏好、本机路径）已清空。原始项目：`https://github.com/Alterssss/dsh-bili-whale`（MIT）。
+
+## 与上游 1.0.3 的差异
+
+- **回复节流**（`listen.cooldownMin`，默认 30 分钟）：两次回复之间的计时起点是「她真的把评论发出去了」的时刻，不是收到消息的时刻。冷却期内到达的外部 @ 与回复直接丢弃——不投递、不写事件、不进记忆，也不在之后补发；主人账号（`owner.mid`）不受限制，同时不会重置别人的冷却。
+- **摘要同步过滤**：`comment-digest` 会按冷却窗口排除被丢弃的消息，否则它们下一轮会从收件箱重新冒出来、又被回一次。
+- **夜间唤醒改槽位制**：第 k 次唤醒固定落在窗口的第 k 个槽位，不会把次数浪费在窗口尾部。
+- **监听提示**：回复前必须先 `debrief` 那条视频，没读到画面和文字就不许说看过；其他人在权限内默认直接回，不再先写草稿等人工审核。
+- **行为文档**：新增「撞见别人在聊《绝区零》里的自己」——默认不回，四条同时成立才回一条，每天最多一条。
+
+- **撞见有人在聊《绝区零》里的自己**：约三分之一出手（原先为默认不回），保留三条硬条件——读过该视频、不站队不争吵、同楼层 7 天不重复；每天最多 1 条，`@主人昵称` 开头。
+
+## 安装
+
+前置：Node.js `^22.13.0 || >=23.4.0`；`ffmpeg` 可选（抽帧看画面用，不装就只能用文字浏览）。
+
+1. 解压到任意目录，例如 `~/.dsh/plugins/dsh-bili-whale`。
+2. 在 DSH 里执行（路径按你的实际位置改）：
+
+   ```
+   dsh plugin --profile desktop add link:<你的路径>/dsh-bili-whale
+   ```
+
+3. 重启 DSH，设置页出现「养鱼」。
+
+> 包名必须保持 `dsh-bili-whale`，`cordis.patch.yml` 里的 `name:` 与它一致；改名会导致设置页 404。
+
+## 第一次配置
+
+1. 把 `docs/config.example.json` 复制到 `~/.dsh/bili-whale.config.json`，至少填三个地方：
+   - `owner.mid` / `owner.name`：你自己（会被 @ 的人）
+   - `self.mid` / `self.name`：用来养的那个账号
+   - `night.windows`：允许醒来的时段，例 `[{"start":"18:00","end":"22:30","wakes":3}]`
+2. 登录：设置页扫码登录，或把 cookie 写进 `~/.bili-ai/credentials.json`（`sessdata`、`bili_jct`、`buvid3`）。
+3. 人设：插件每次投递会读 `~/.bili-ai/persona.md`；不写也行，会退回 `config.persona`。
+4. 跑一次自检：`node tools/bili.mjs selftest`。
+
+## 安全约定
+
+- 账号凭据只落本机（`~/.bili-ai/`），插件不上传任何地方。
+- 插件自带 B 站请求限流；不要把轮询间隔压到 60 秒以下，否则容易 412。
+- 公开评论会署名到你的小号上，先想清楚再开自动分享。
+
+## 已知限制
+
+- B 站「@我的」通知不保证送达；评论发出后立刻删除，通知会一起消失。
+- `listen.allDay=false` 时只在 `night.windows` 时段监听，夜里收到的 @ 要等下一个窗口。
+- 免费或弱模型不适合当默认模型：养鱼的 formation 需要稳定 JSON，弱模型会超时或产出无效结构。
